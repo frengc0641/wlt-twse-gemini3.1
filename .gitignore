@@ -1,0 +1,7 @@
+# Ignore large wavelet image directories
+2wlt/
+wlt_twse_cen/
+
+# Ignore local editor/workspace configurations
+*.code-workspace
+.vscode/
